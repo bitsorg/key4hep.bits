@@ -62,11 +62,11 @@ in the bits user guide.
   [Composing profiles](https://github.com/bitsorg/stacks.bits#composing-profiles). Key4hep
   uses `gcc15::opt`, so builds run in `x86_64-el9-gcc15-opt`.
 - **Always pass the release on the command line** (`--set release=LCG_110`, or record it
-  with `bits use` as above). `main` is only the default. The value selects the
-  `lcg.bits` and `stacks.bits` branches and the CVMFS `{release}` path segment, and it
-  enters every package hash. A release chosen any other way hashes differently, so
-  nothing built by the other groups is reused. The release must exist as a branch of
-  both `lcg.bits` and `stacks.bits`.
+  with `bits use` as above). `main` is only the default. The value names the CVMFS
+  `{release}` path segment and, by default, the `lcg.bits` branch; `--set
+  lcg_branch=<branch>` moves the recipe pool alone and `--set stacks_branch=<branch>`
+  the policy layer. `release` no longer enters the build environment. It must exist as
+  a branch of `lcg.bits`; `stacks.bits` stays on `main` unless asked.
 - **The `key4hep` meta-package.** `key4hep.sh` builds nothing itself; it only requires
   the stack. A few versions are pinned inline (`acts = 44.4.0`,
   `k4actstracking = v00-02`). Everything else follows the `lcg.bits` branch selected by
