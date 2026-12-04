@@ -9,8 +9,8 @@ requires:
   - EDM4hep
   - DD4hep
   - Gaudi
-  - acts = 44.4.0
-  - k4actstracking = v00-02
+  - acts
+  - k4actstracking
   - k4fwcore
   - k4edm4hep2lcioconv
   - k4marlinwrapper
@@ -34,6 +34,7 @@ requires:
   - ipython
   - mold
   # iLCSoft / FCC / Marlin top-level packages
+  - aprilcontent
   - cedviewer
   - cldconfig
   - clicperformance
@@ -54,6 +55,7 @@ requires:
   - k4_project_template
   - k4clue
   - k4generatorsconfig
+  - k4pfhitml
   - k4rectracker
   - k4simdelphes
   - lcfiplus
@@ -67,6 +69,7 @@ requires:
   - opendatadetector
   - pandoraanalysis
   - physsim
+  - sdhcalcontent
 build_requires:
   - bits-recipe-tools
   - "GCC-Toolchain:(?!osx)"

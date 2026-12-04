@@ -68,9 +68,9 @@ in the bits user guide.
   the policy layer. `release` no longer enters the build environment. It must exist as
   a branch of `lcg.bits`; `stacks.bits` stays on `main` unless asked.
 - **The `key4hep` meta-package.** `key4hep.sh` builds nothing itself; it only requires
-  the stack. A few versions are pinned inline (`acts = 44.4.0`,
-  `k4actstracking = v00-02`). Everything else follows the `lcg.bits` branch selected by
-  `release`. An inline pin changes only that package and its dependents.
+  the stack. Its packages follow the `lcg.bits` branch selected by `release`, except
+  marlin, conddbmysql and genfit: `defaults-key4hep.sh` overrides them to Key4hep's
+  versions, because the externals build and SHiP use them at the pool's.
 - **CVMFS layout.** Builds publish under `/cvmfs/bits.cern.ch/key4hep` with the shared
   [stacks.bits layout](https://github.com/bitsorg/stacks.bits#cvmfs-layout); only the
   prefix differs. `prefix` must match `cvmfs_prefix` in the bits-console Key4hep community
