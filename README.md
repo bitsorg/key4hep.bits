@@ -69,8 +69,8 @@ in the bits user guide.
   a branch of `lcg.bits`; `stacks.bits` stays on `main` unless asked.
 - **The `key4hep` meta-package.** `key4hep.sh` builds nothing itself; it only requires
   the stack. Its packages follow the `lcg.bits` branch selected by `release`, except
-  marlin, conddbmysql and genfit: `defaults-key4hep.sh` overrides them to Key4hep's
-  versions, because the externals build and SHiP use them at the pool's.
+  marlin and conddbmysql: `defaults-key4hep.sh` overrides them to Key4hep's versions,
+  because the externals build uses them at the pool's.
 - **CVMFS layout.** Builds publish under `/cvmfs/bits.cern.ch/key4hep` with the shared
   [stacks.bits layout](https://github.com/bitsorg/stacks.bits#cvmfs-layout); only the
   prefix differs. `prefix` must match `cvmfs_prefix` in the bits-console Key4hep community

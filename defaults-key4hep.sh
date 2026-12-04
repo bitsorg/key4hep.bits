@@ -36,18 +36,14 @@ overrides:
     tag: "%(lcg_branch)s"
   stacks.bits:
     tag: "%(stacks_branch)s"
-  # Key4hep's versions (lcgcmake's key4hep toolchain) of packages other stacks share:
-  # set here so the externals build and SHiP keep the pool's.
+  # Key4hep's versions (lcgcmake's key4hep toolchain) of packages the externals build
+  # shares: set here so the externals build keeps the pool's.
   marlin:
     version: "01.19.07"
     tag: "v01-19-07"
   conddbmysql:
     version: "0.10"
     tag: "CondDBMySQL_ILC-0-10"
-  genfit:
-    version: "2.3.0"
-    sources:
-      - https://lcgpackages.web.cern.ch/tarFiles/sources/GenFit-2.3.0.tar.gz
 
 # The key4hep CVMFS namespace and layout are in cvmfs.yaml.
 ---
