@@ -74,3 +74,8 @@ build_requires:
   - bits-recipe-tools
   - "GCC-Toolchain:(?!osx)"
 ---
+#!/bin/bash -e
+# A meta-package: its modulefile loads the stack's modules (bits enter key4hep/latest).
+. $(bits-include ModuleRecipe)
+MODULE_OPTIONS="--none"
+MakeModule
